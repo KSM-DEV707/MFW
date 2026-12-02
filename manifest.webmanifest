@@ -1,0 +1,1 @@
+{"name": "MY FOOTBALL WORLD", "short_name": "MFW", "id": "./", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#0715a8", "theme_color": "#0715a8", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
